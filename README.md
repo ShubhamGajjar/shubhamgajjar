@@ -49,6 +49,16 @@ Decoder-side channel attention, chosen through a ten-variant study. Pooled Dice 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+**[twice](https://github.com/ShubhamGajjar/twice)**<br>
+<sub>Open source · 2026 – present</sub>
+
+Finds the corrections you keep giving your AI coding agent, then tests whether a written rule actually stops the mistake by replaying the original request with and without it. Reads Claude Code, Codex, Antigravity CLI and OpenCode logs, and runs on its own as a Claude Code plugin. Built with Claude Code.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **MorphoCLIP**<br>
